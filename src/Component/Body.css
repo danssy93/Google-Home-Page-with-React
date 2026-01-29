@@ -1,0 +1,365 @@
+/* Main Body CSS */
+body {
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-color: #fff;
+  color: #202124;
+  padding-top: 0px;
+}
+
+/* Main Content Styles */
+.main {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  flex: 1;
+  padding-top: 20px;
+  margin-top: 0; /* Space for fixed header */
+  text-align: center;
+}
+
+/* Google Logo */
+/* .logo {
+  width: 292px;
+  height: 100px;
+  margin-bottom: 30px;
+  object-fit: contain;
+} */
+
+.logo-text {
+  font-size: 92px;
+  font-weight: 400;
+  font-family: "Product Sans", Arial, sans-serif;
+  letter-spacing: -4px;
+  margin-bottom: 30px;
+  line-height: 1;
+  position: relative;
+  padding: 10px 0;
+  cursor: default;
+  user-select: none;
+}
+
+/* Individual letter colors */
+.logo-text span:nth-child(1) {
+  color: #4285f4;
+} /* G - blue */
+.logo-text span:nth-child(2) {
+  color: #ea4335;
+} /* o - red */
+.logo-text span:nth-child(3) {
+  color: #fbbc05;
+} /* o - yellow */
+.logo-text span:nth-child(4) {
+  color: #4285f4;
+} /* g - blue */
+.logo-text span:nth-child(5) {
+  color: #34a853;
+} /* l - green */
+.logo-text span:nth-child(6) {
+  color: #ea4335;
+} /* e - red */
+
+/* Smooth color transition on hover */
+.logo-text span {
+  display: inline-block;
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+/* Hover effect - letters slightly bounce */
+.logo-text:hover span {
+  animation: bounce 0.5s ease;
+}
+
+/* Individual bounce delays */
+.logo-text:hover span:nth-child(1) {
+  animation-delay: 0.1s;
+}
+.logo-text:hover span:nth-child(2) {
+  animation-delay: 0.2s;
+}
+.logo-text:hover span:nth-child(3) {
+  animation-delay: 0.3s;
+}
+.logo-text:hover span:nth-child(4) {
+  animation-delay: 0.4s;
+}
+.logo-text:hover span:nth-child(5) {
+  animation-delay: 0.5s;
+}
+.logo-text:hover span:nth-child(6) {
+  animation-delay: 0.6s;
+}
+
+@keyframes bounce {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+/* Subtty glow effect */
+.logo-text::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: linear-gradient(
+    90deg,
+    #4285f4 0%,
+    #ea4335 20%,
+    #fbbc05 40%,
+    #4285f4 60%,
+    #34a853 80%,
+    #ea4335 100%
+  );
+  border-radius: 2px;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.logo-text:hover::after {
+  opacity: 0.7;
+}
+
+/* Search Box */
+.search-box {
+  width: 100%;
+  max-width: 584px;
+  display: flex;
+  align-items: center;
+  background: #fff;
+  border: 1px solid #dfe1e5;
+  border-radius: 24px;
+  padding: 8px 20px;
+  margin-bottom: 30px;
+  box-shadow: 0 1px 6px rgba(32, 33, 36, 0.08);
+  transition: all 0.3s ease;
+}
+
+.search-box:hover,
+.search-box:focus-within {
+  box-shadow: 0 1px 8px rgba(32, 33, 36, 0.15);
+  border-color: rgba(223, 225, 229, 0);
+}
+
+/* Icons */
+.icon {
+  font-size: 20px;
+  color: #9aa0a6;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  transition: all 0.2s ease;
+}
+
+.icon:hover {
+  background-color: rgba(60, 64, 67, 0.08);
+  color: #5f6368;
+}
+
+.icon.plus {
+  font-size: 24px;
+  font-weight: 300;
+  color: #4285f4;
+  margin-right: 10px;
+}
+
+.search-icons {
+  display: flex;
+  gap: 5px;
+  margin-left: 10px;
+}
+
+/* Input Field */
+.search-box input {
+  flex: 1;
+  min-width: 450px;
+  border: none;
+  outline: none;
+  font-size: 16px;
+  padding: 10px;
+  background: transparent;
+  color: #202124;
+}
+
+.search-box input::placeholder {
+  color: #9aa0a6;
+}
+
+/* AI Button */
+.ai-btn {
+  background: linear-gradient(135deg, #4285f4, #34a853);
+  color: white;
+  border: none;
+  border-radius: 20px;
+  padding: 8px 16px;
+  font-size: 13px;
+  font-weight: 500;
+  margin-left: 10px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  white-space: nowrap;
+}
+
+.ai-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 2px 8px rgba(66, 133, 244, 0.3);
+}
+
+.ai-btn:active {
+  transform: translateY(0);
+}
+
+/* Search Buttons */
+.buttons {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+.buttons button {
+  background-color: #f8f9fa;
+  border: 1px solid #f8f9fa;
+  border-radius: 4px;
+  color: #3c4043;
+  font-size: 14px;
+  padding: 10px 20px;
+  cursor: pointer;
+  min-width: 140px;
+  transition: all 0.2s ease;
+}
+
+.buttons button:hover {
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  border: 1px solid #dadce0;
+  color: #202124;
+}
+
+/* Languages Section */
+.languages {
+  font-size: 13px;
+  color: #3c4043;
+  margin-top: 10px;
+}
+
+.languages a {
+  color: #1a0dab;
+  text-decoration: none;
+  margin: 0 5px;
+  padding: 2px 5px;
+  border-radius: 3px;
+  transition: all 0.2s ease;
+}
+
+.languages a:hover {
+  text-decoration: underline;
+  background-color: rgba(26, 13, 171, 0.05);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .main {
+    margin-top: 40px;
+    padding: 10px;
+  }
+
+  .logo {
+    width: 250px;
+    height: auto;
+    margin-bottom: 25px;
+  }
+
+  .search-box {
+    max-width: 90%;
+    padding: 6px 15px;
+  }
+
+  .buttons {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .buttons button {
+    min-width: 200px;
+  }
+}
+
+@media (max-width: 480px) {
+  .main {
+    margin-top: 50px;
+    padding: 10px;
+  }
+
+  .logo {
+    width: 200px;
+    margin-bottom: 20px;
+  }
+
+  .search-box {
+    max-width: 95%;
+    padding: 5px 12px;
+  }
+
+  .ai-btn {
+    display: none; /* Hide AI button on small screens */
+  }
+
+  .search-icons .icon:nth-child(2) {
+    display: none; /* Hide camera icon on small screens */
+  }
+
+  .languages {
+    font-size: 12px;
+    padding: 0 10px;
+  }
+
+  .languages a {
+    display: inline-block;
+    margin: 3px;
+  }
+}
+
+/* Animation for search box */
+@keyframes searchFocus {
+  from {
+    box-shadow: 0 1px 6px rgba(32, 33, 36, 0.08);
+  }
+  to {
+    box-shadow: 0 1px 10px rgba(32, 33, 36, 0.2);
+  }
+}
+
+.search-box:focus-within {
+  animation: searchFocus 0.3s ease forwards;
+}
+
+/* Animation for AI button */
+@keyframes aiPulse {
+  0%,
+  100% {
+    box-shadow: 0 2px 8px rgba(66, 133, 244, 0.3);
+  }
+  50% {
+    box-shadow: 0 2px 12px rgba(66, 133, 244, 0.5);
+  }
+}
+
+.ai-btn {
+  animation: aiPulse 2s infinite;
+}

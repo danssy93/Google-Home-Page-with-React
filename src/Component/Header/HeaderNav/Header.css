@@ -1,0 +1,181 @@
+/* Google Header CSS */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+  color: #333;
+}
+
+/* Top Header Styles */
+.top-header {
+  width: 100%;
+  padding: 15px 20px;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  position: relative;
+  padding: 8px 20px;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+}
+
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+/* Link Styles */
+.header-right a {
+  text-decoration: none;
+  color: rgba(0, 0, 0, 0.87);
+  font-size: 13px;
+  line-height: 24px;
+  padding: 5px 8px;
+  border-radius: 4px;
+  transition: all 0.2s ease;
+}
+
+.header-right a:hover {
+  text-decoration: underline;
+  background-color: rgba(60, 64, 67, 0.08);
+}
+
+/* Google Apps Icon (9-dot grid) */
+.apps-icon {
+  width: 40px;
+  height: 40px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: repeat(3, 1fr);
+  gap: 3px;
+  padding: 8px;
+  cursor: pointer;
+  border-radius: 50%;
+  position: relative;
+  margin: 0 4px;
+}
+
+.apps-icon:hover {
+  background-color: rgba(60, 64, 67, 0.08);
+}
+
+.apps-icon span {
+  background-color: #5f6368;
+  border-radius: 50%;
+  width: 4px;
+  height: 4px;
+  display: block;
+}
+
+/* Hover effect for apps icon */
+.apps-icon:hover span {
+  background-color: #1a73e8;
+}
+
+/* Profile Circle */
+.profile {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: #1a73e8;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  margin-left: 8px;
+  border: 2px solid transparent;
+  transition: all 0.2s ease;
+}
+
+.profile:hover {
+  background-color: #0d62d9;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
+  border-color: rgba(0, 0, 0, 0.1);
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+  .top-header {
+    padding: 10px 15px;
+  }
+
+  .header-right {
+    gap: 10px;
+  }
+
+  .header-right a {
+    font-size: 12px;
+    padding: 4px 6px;
+  }
+}
+
+@media (max-width: 480px) {
+  .top-header {
+    padding: 8px 10px;
+  }
+
+  .header-right {
+    gap: 8px;
+  }
+
+  .header-right a:nth-child(2) {
+    display: none; /* Hide "Images" on very small screens */
+  }
+
+  .apps-icon,
+  .profile {
+    width: 36px;
+    height: 36px;
+  }
+}
+
+/* Animation for apps icon dots */
+@keyframes pulse {
+  0%,
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  50% {
+    transform: scale(1.2);
+    opacity: 0.8;
+  }
+}
+
+.apps-icon:hover span:nth-child(1) {
+  animation: pulse 0.6s ease 0.1s infinite;
+}
+.apps-icon:hover span:nth-child(2) {
+  animation: pulse 0.6s ease 0.2s infinite;
+}
+.apps-icon:hover span:nth-child(3) {
+  animation: pulse 0.6s ease 0.3s infinite;
+}
+.apps-icon:hover span:nth-child(4) {
+  animation: pulse 0.6s ease 0.4s infinite;
+}
+.apps-icon:hover span:nth-child(5) {
+  animation: pulse 0.6s ease 0.5s infinite;
+}
+.apps-icon:hover span:nth-child(6) {
+  animation: pulse 0.6s ease 0.6s infinite;
+}
+.apps-icon:hover span:nth-child(7) {
+  animation: pulse 0.6s ease 0.7s infinite;
+}
+.apps-icon:hover span:nth-child(8) {
+  animation: pulse 0.6s ease 0.8s infinite;
+}
+.apps-icon:hover span:nth-child(9) {
+  animation: pulse 0.6s ease 0.9s infinite;
+}
