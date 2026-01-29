@@ -25,8 +25,8 @@ export function Body() {
         <div className="search-icons">
           <span className="icon">🎤</span>
           <span className="icon">📷</span>
+          <span className="ai-btn">AI Mode</span>
         </div>
-        <button className="ai-btn">AI Mode</button>
       </div>
 
       <div className="buttons">

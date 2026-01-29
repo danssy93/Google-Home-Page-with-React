@@ -18,10 +18,12 @@ body {
   display: flex;
   justify-content: flex-end;
   align-items: center;
-  position: relative;
+  position: fixed;
   padding: 8px 20px;
+  height: 60px;
   top: 0;
   left: 0;
+  right: 0;
   z-index: 1000;
 }
 

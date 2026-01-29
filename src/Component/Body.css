@@ -135,8 +135,8 @@ body {
 
 /* Search Box */
 .search-box {
-  width: 100%;
-  max-width: 584px;
+  /* width: 100%; */
+  max-width: 700px;
   display: flex;
   align-items: center;
   background: #fff;
@@ -146,6 +146,7 @@ body {
   margin-bottom: 30px;
   box-shadow: 0 1px 6px rgba(32, 33, 36, 0.08);
   transition: all 0.3s ease;
+  overflow: hidden;
 }
 
 .search-box:hover,
@@ -166,6 +167,7 @@ body {
   height: 40px;
   border-radius: 50%;
   transition: all 0.2s ease;
+  padding: 4px;
 }
 
 .icon:hover {
@@ -184,6 +186,7 @@ body {
   display: flex;
   gap: 5px;
   margin-left: 10px;
+  align-items: center;
 }
 
 /* Input Field */
@@ -193,7 +196,7 @@ body {
   border: none;
   outline: none;
   font-size: 16px;
-  padding: 10px;
+  padding: 8px 120px 8px 16px;
   background: transparent;
   color: #202124;
 }
